@@ -1957,28 +1957,23 @@ dialog::backdrop {
   .brand-emblem { width: 44px; height: 44px; flex-basis: 44px; border-radius: 9px; }
 }
 
-/* Crop the approved artwork in its frame, preserving the original asset. */
-.brand.brand-wordmark {
+/* Preserve the complete vector logo and its phone number without cropping. */
+.brand.brand-vector {
   display: block;
-  position: relative;
   flex: 0 0 auto;
-  width: 190px;
-  height: 65px;
-  overflow: hidden;
-  background: #faf8f1;
+  width: 73px;
+  height: 76px;
 }
-.brand-wordmark img {
-  position: absolute;
-  width: 110%;
-  height: auto;
-  max-width: none;
-  left: -5%;
-  top: -128%;
+.brand-vector img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
-.site-header { padding-top: 12px; padding-bottom: 12px; }
-.site-header .brand-wordmark { mix-blend-mode: multiply; }
-footer .brand-wordmark { border-radius: 3px; }
+.site-header { padding-top: 8px; padding-bottom: 8px; }
+footer .brand.brand-vector { width: 153px; height: 160px; }
+footer .brand-vector img { filter: invert(1); }
 @media (max-width: 760px) {
-  .brand.brand-wordmark { width: 150px; height: 51px; }
-  .site-header { padding-top: 10px; padding-bottom: 10px; }
+  .brand.brand-vector { width: 61px; height: 64px; }
+  .site-header { padding-top: 6px; padding-bottom: 6px; }
 }

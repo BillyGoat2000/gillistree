@@ -69,12 +69,13 @@ function Icon({ name }: { name: IconName }) {
 }
 function Logo() {
   return (
-    <a className="brand brand-wordmark" href="#home" aria-label="Gillis Tree Solutions home">
+    <a className="brand brand-vector" href="#home" aria-label="Gillis Tree Solutions home">
         <Image
-          src="/images/gillis-wordmark.png"
+          src="/images/gillis-logo-vector.svg"
           alt=""
-          width={440}
-          height={440}
+          width={460}
+          height={480}
+          unoptimized
           priority
         />
     </a>
