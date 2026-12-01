@@ -1857,3 +1857,61 @@ dialog::backdrop {
     letter-spacing: -2px;
   }
 }
+
+/* Owner-supplied header mark; preserve the original artwork. */
+.brand-mascot {
+  width: 80px;
+  height: 60px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.hero-social {
+  width: 100%;
+  margin-top: 27px;
+  padding-top: 18px;
+  border-top: 1px solid #ffffff25;
+}
+.hero-social p {
+  margin: 0 0 4px;
+  color: #bdcdb4;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+}
+.hero-social ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 19px;
+  row-gap: 0;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.hero-social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  font-size: 11px;
+  color: #edf1e7;
+  transition: color .2s;
+}
+.hero-social a span { color: #aebe9f; font-size: 12px; }
+.hero-social a:hover, .hero-social a:hover span { color: var(--orange); }
+.hero-social a:focus-visible { outline-color: var(--orange); }
+.hero-social + .hero-foot { padding-top: 18px; }
+@media (max-width: 1100px) {
+  .brand-mascot { width: 64px; height: 48px; }
+  .site-header nav { gap: 14px; }
+}
+@media (max-width: 760px) {
+  .brand-mascot { width: 68px; height: 51px; }
+  .hero-social { margin-top: 22px; padding-top: 16px; }
+  .hero-social ul { column-gap: 17px; }
+  .hero-social a { font-size: 10px; }
+  .hero-social + .hero-foot { margin-top: 8px; }
+}
+@media (max-width: 400px) {
+  .site-header .header-cta { display: none; }
+  .site-header .menu-toggle { margin-left: auto; }
+}

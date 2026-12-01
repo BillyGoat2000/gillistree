@@ -67,12 +67,23 @@ function Icon({ name }: { name: IconName }) {
     </svg>
   );
 }
-function Logo() {
+function Logo({ custom = false }: { custom?: boolean }) {
   return (
     <a className="brand" href="#home" aria-label="Gillis Tree Solutions home">
-      <span className="brand-symbol">
-        <Icon name="tree" />
-      </span>
+      {custom ? (
+        <Image
+          className="brand-mascot"
+          src="/images/gillis-logo.png"
+          alt=""
+          width={80}
+          height={60}
+          priority
+        />
+      ) : (
+        <span className="brand-symbol">
+          <Icon name="tree" />
+        </span>
+      )}
       <span>
         GILLIS<small>TREE SOLUTIONS</small>
       </span>
@@ -117,7 +128,7 @@ export default function Home() {
         </div>
       </div>
       <header className="site-header">
-        <Logo />
+        <Logo custom />
         <nav
           id="main-navigation"
           className={menu ? "open" : ""}
@@ -176,6 +187,24 @@ export default function Home() {
                   {business.phone}
                 </span>
               </a>
+            </div>
+            <div className="hero-social">
+              <p>FOLLOW GILLIS</p>
+              <ul aria-label="Gillis social media profiles">
+                {socialProfiles.map((profile) => (
+                  <li key={profile.name}>
+                    <a
+                      href={profile.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${profile.name} (opens in a new tab)`}
+                    >
+                      {profile.name}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
             <div className="hero-foot">
               <span>BASED IN BELMONT, MI</span>
