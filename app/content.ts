@@ -106,12 +106,6 @@ export const projects = [
     alt: "AI-recreated before-and-after illustration showing tree material in front of a log home and the cleared yard",
   },
   {
-    image: "/images/recreated-6.webp",
-    title: "Opening up the landscape",
-    category: "Lot clearing",
-    alt: "AI-recreated before-and-after illustration showing a wooded edge and the open lawn afterward",
-  },
-  {
     image: "/images/recreated-4.webp",
     title: "Work around an outbuilding",
     category: "Tree removal",

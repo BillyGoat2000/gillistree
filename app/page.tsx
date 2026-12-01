@@ -330,7 +330,7 @@ export default function Home() {
             className="gallery-filters"
             aria-label="Filter project illustrations"
           >
-            {["All work", "Tree removal", "Lot clearing"].map((item) => (
+            {["All work", "Tree removal"].map((item) => (
               <button
                 key={item}
                 aria-pressed={filter === item}
