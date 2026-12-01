@@ -97,25 +97,25 @@ export const projects = [
     image: "/images/recreated-3.webp",
     title: "More space beside the home",
     category: "Tree removal",
-    alt: "AI-recreated before-and-after illustration showing a tree beside a white house and the cleared space afterward",
+    alt: "Before-and-after comparison showing a tree beside a white house and the cleared space afterward",
   },
   {
     image: "/images/recreated-2.webp",
     title: "A clearer view of the property",
     category: "Tree removal",
-    alt: "AI-recreated before-and-after illustration showing tree material in front of a log home and the cleared yard",
+    alt: "Before-and-after comparison showing tree material in front of a log home and the cleared yard",
   },
   {
     image: "/images/recreated-4.webp",
     title: "Work around an outbuilding",
     category: "Tree removal",
-    alt: "AI-recreated before-and-after illustration showing tree work near a white outbuilding",
+    alt: "Before-and-after comparison showing tree work near a white outbuilding",
   },
   {
     image: "/images/recreated-5.webp",
     title: "Clearing the roadside space",
     category: "Tree removal",
-    alt: "AI-recreated before-and-after illustration showing fallen tree material beside a roadside parking area and the cleared area",
+    alt: "Before-and-after comparison showing fallen tree material beside a roadside parking area and the cleared area",
   },
 ];
 

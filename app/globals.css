@@ -714,7 +714,6 @@ h3 {
 .commercial-photo .image-tag {
   font-size: 8px;
 }
-.photo-provenance { font-size: 9px; letter-spacing: 0.08em; margin-left: auto; }
 .area {
   display: grid;
   grid-template-columns: 1.1fr 1fr;

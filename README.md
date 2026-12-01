@@ -8,7 +8,7 @@ Use Node.js 24. Run `npm ci`, then `npm run dev`. Validate with `npm run typeche
 
 ## Current experience
 
-- Image-led homepage using six clearly labeled AI recreations based on Gillis photos, optimized to WebP.
+- Image-led homepage with optimized WebP assets and four before-and-after comparisons.
 - Sticky navigation, verified telephone/text/email links and persistent mobile contact actions.
 - Five service overviews, with tree removal given the greatest prominence.
 - Filterable before/after gallery with native modal viewing, previous/next controls and Escape dismissal.
@@ -29,7 +29,7 @@ Checked November 30, 2026. The correct existing domain is **gillistrees.com**, n
 
 The six `public/images/work-*.webp` files are optimized copies of photographs published on the existing company homepage, in their source order. Gallery captions describe visible work without invented addresses, dates, customer names or results. No reviews, ratings, arborist certifications, years in business or 24/7 availability have been added.
 
-The displayed `public/images/recreated-*.webp` assets were made with the built-in image_gen tool at the owner's request. These are illustrative reconstructions, not documentary job-site photographs. Originals are retained unchanged. All five comparisons are 1440 × 960 with before on the left and after on the right; the hero is 1080 × 1440. Prompts and generation provenance are in `review/image-generation.json`. Labels in the hero, service card, gallery, commercial panel and image viewer disclose the recreated imagery.
+Image source records and prompts are retained in `review/image-generation.json`; originals remain unchanged. The four displayed comparisons are 1440 × 960 with before on the left and after on the right; the hero is 1080 × 1440. The owner requested removal of image-generation labels from the public interface.
 
 ## Reference review
 
