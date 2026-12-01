@@ -71,10 +71,10 @@ function Logo() {
   return (
     <a className="brand brand-vector" href="#home" aria-label="Gillis Tree Solutions home">
         <Image
-          src="/images/gillis-logo-vector.svg"
+          src="/images/gillis-logo-horizontal.svg"
           alt=""
-          width={460}
-          height={480}
+          width={420}
+          height={130}
           unoptimized
           priority
         />

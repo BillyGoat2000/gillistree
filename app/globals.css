@@ -1961,8 +1961,8 @@ dialog::backdrop {
 .brand.brand-vector {
   display: block;
   flex: 0 0 auto;
-  width: 73px;
-  height: 76px;
+  width: 220px;
+  height: 68px;
 }
 .brand-vector img {
   display: block;
@@ -1971,9 +1971,9 @@ dialog::backdrop {
   object-fit: contain;
 }
 .site-header { padding-top: 8px; padding-bottom: 8px; }
-footer .brand.brand-vector { width: 153px; height: 160px; }
+footer .brand.brand-vector { width: 250px; height: 78px; max-width: 100%; }
 footer .brand-vector img { filter: invert(1); }
 @media (max-width: 760px) {
-  .brand.brand-vector { width: 61px; height: 64px; }
+  .brand.brand-vector { width: 174px; height: 54px; }
   .site-header { padding-top: 6px; padding-bottom: 6px; }
 }
