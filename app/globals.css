@@ -1935,3 +1935,51 @@ dialog::backdrop {
   .site-header .header-cta { display: none; }
   .site-header .menu-toggle { margin-left: auto; }
 }
+
+/* Display the selected emblem beside the responsive HTML wordmark. */
+.brand-emblem {
+  display: block;
+  position: relative;
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.brand-emblem img {
+  position: absolute;
+  width: 172%;
+  height: 172%;
+  max-width: none;
+  left: -35.6%;
+  top: -15.6%;
+}
+@media (max-width: 760px) {
+  .brand-emblem { width: 44px; height: 44px; flex-basis: 44px; border-radius: 9px; }
+}
+
+/* Crop the approved artwork in its frame, preserving the original asset. */
+.brand.brand-wordmark {
+  display: block;
+  position: relative;
+  flex: 0 0 auto;
+  width: 190px;
+  height: 65px;
+  overflow: hidden;
+  background: #faf8f1;
+}
+.brand-wordmark img {
+  position: absolute;
+  width: 110%;
+  height: auto;
+  max-width: none;
+  left: -5%;
+  top: -128%;
+}
+.site-header { padding-top: 12px; padding-bottom: 12px; }
+.site-header .brand-wordmark { mix-blend-mode: multiply; }
+footer .brand-wordmark { border-radius: 3px; }
+@media (max-width: 760px) {
+  .brand.brand-wordmark { width: 150px; height: 51px; }
+  .site-header { padding-top: 10px; padding-bottom: 10px; }
+}

@@ -67,26 +67,16 @@ function Icon({ name }: { name: IconName }) {
     </svg>
   );
 }
-function Logo({ custom = false }: { custom?: boolean }) {
+function Logo() {
   return (
-    <a className="brand" href="#home" aria-label="Gillis Tree Solutions home">
-      {custom ? (
+    <a className="brand brand-wordmark" href="#home" aria-label="Gillis Tree Solutions home">
         <Image
-          className="brand-mascot"
-          src="/images/gillis-logo.png"
+          src="/images/gillis-wordmark.png"
           alt=""
-          width={80}
-          height={60}
+          width={440}
+          height={440}
           priority
         />
-      ) : (
-        <span className="brand-symbol">
-          <Icon name="tree" />
-        </span>
-      )}
-      <span>
-        GILLIS<small>TREE SOLUTIONS</small>
-      </span>
     </a>
   );
 }
@@ -128,7 +118,7 @@ export default function Home() {
         </div>
       </div>
       <header className="site-header">
-        <Logo custom />
+        <Logo />
         <nav
           id="main-navigation"
           className={menu ? "open" : ""}
