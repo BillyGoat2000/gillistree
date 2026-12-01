@@ -94,34 +94,34 @@ export const services = [
 
 export const projects = [
   {
-    image: "/images/work-3.webp",
+    image: "/images/recreated-3.webp",
     title: "More space beside the home",
     category: "Tree removal",
-    alt: "Gillis before-and-after photo showing a tree beside a white house and the cleared space afterward",
+    alt: "AI-recreated before-and-after illustration showing a tree beside a white house and the cleared space afterward",
   },
   {
-    image: "/images/work-2.webp",
+    image: "/images/recreated-2.webp",
     title: "A clearer view of the property",
     category: "Tree removal",
-    alt: "Gillis before-and-after photograph showing tree material in front of a brick home and the cleared yard",
+    alt: "AI-recreated before-and-after illustration showing tree material in front of a log home and the cleared yard",
   },
   {
-    image: "/images/work-6.webp",
+    image: "/images/recreated-6.webp",
     title: "Opening up the landscape",
     category: "Lot clearing",
-    alt: "Gillis before-and-after photograph showing a wooded edge and the open lawn afterward",
+    alt: "AI-recreated before-and-after illustration showing a wooded edge and the open lawn afterward",
   },
   {
-    image: "/images/work-4.webp",
+    image: "/images/recreated-4.webp",
     title: "Work around an outbuilding",
     category: "Tree removal",
-    alt: "Gillis before-and-after comparison showing tree work near a white outbuilding",
+    alt: "AI-recreated before-and-after illustration showing tree work near a white outbuilding",
   },
   {
-    image: "/images/work-5.webp",
+    image: "/images/recreated-5.webp",
     title: "Clearing the roadside space",
     category: "Tree removal",
-    alt: "Gillis before-and-after comparison showing a tree beside a roadside fence and the cleared area",
+    alt: "AI-recreated before-and-after illustration showing fallen tree material beside a roadside parking area and the cleared area",
   },
 ];
 

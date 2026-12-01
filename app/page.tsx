@@ -215,8 +215,8 @@ export default function Home() {
           </div>
           <div className="hero-visual">
             <Image
-              src="/images/work-1.webp"
-              alt="Gillis lift-assisted tree work beside a home"
+              src="/images/recreated-1.webp"
+              alt="AI recreation of lift-assisted tree work beside a home"
               fill
               priority
               sizes="(max-width: 760px) 100vw, 48vw"
@@ -228,7 +228,7 @@ export default function Home() {
                 <br />
                 <strong>Even in the tight spots.</strong>
               </div>
-              <span className="photo-index">01 / ON SITE</span>
+              <span className="photo-provenance">AI RECREATION</span>
             </div>
           </div>
         </section>
@@ -269,12 +269,12 @@ export default function Home() {
             >
               <div className="featured-photo">
                 <Image
-                  src="/images/work-1.webp"
-                  alt="A lift positioned for tree work beside a house"
+                  src="/images/recreated-1.webp"
+                  alt="AI recreation of a lift positioned for tree work beside a house"
                   fill
                   sizes="(max-width: 760px) 100vw, 35vw"
                 />
-                <span className="image-tag">OUR CORE SERVICE</span>
+                <span className="image-tag">TREE REMOVAL · AI RECREATION</span>
               </div>
               <div className="featured-body">
                 <span className="card-index">01 / TREE REMOVAL</span>
@@ -314,16 +314,16 @@ export default function Home() {
             <div>
               <p className="eyebrow">02 / SEE THE DIFFERENCE</p>
               <h2>
-                Real properties.
+                A clearer view.
                 <br />
-                <em>Real progress.</em>
+                <em>Before & after.</em>
               </h2>
             </div>
             <div className="work-heading-side">
               <p>
-                Before-and-after photographs
+                AI-recreated comparisons based on
                 <br />
-                from Gillis Tree Solutions.
+                Gillis project photos. Illustrations, not job-site photographs.
               </p>
               <a
                 className="underlined"
@@ -338,7 +338,7 @@ export default function Home() {
           </div>
           <div
             className="gallery-filters"
-            aria-label="Filter project photographs"
+            aria-label="Filter project illustrations"
           >
             {["All work", "Tree removal", "Lot clearing"].map((item) => (
               <button
@@ -367,12 +367,14 @@ export default function Home() {
                         fill
                         sizes="(max-width: 600px) 85vw, (max-width: 1000px) 45vw, 30vw"
                       />
+                      <span className="comparison-label before">Before</span>
+                      <span className="comparison-label after">After</span>
                       <span className="expand-icon" aria-hidden="true">
                         ↗
                       </span>
                     </div>
                     <div className="project-caption">
-                      <small>{project.category}</small>
+                      <small>{project.category} · AI recreation</small>
                       <h3>{project.title}</h3>
                       <span>
                         View comparison <span aria-hidden="true">↗</span>
@@ -477,12 +479,12 @@ export default function Home() {
           </div>
           <div className="commercial-photo">
             <Image
-              src="/images/work-4.webp"
-              alt="Before-and-after tree work around an outbuilding, from the Gillis project archive"
+              src="/images/recreated-4.webp"
+              alt="AI-recreated before-and-after illustration of limb removal from an outbuilding"
               fill
               sizes="(max-width: 760px) 100vw, 45vw"
             />
-            <span className="image-tag">FROM THE GILLIS PROJECT ARCHIVE</span>
+            <span className="image-tag">AI RECREATION · BEFORE / AFTER</span>
           </div>
         </section>
         <section className="area section" id="service-area">
@@ -688,7 +690,7 @@ export default function Home() {
                 className="close"
                 autoFocus
                 onClick={() => setProjectIndex(null)}
-                aria-label="Close project photograph"
+                aria-label="Close project illustration"
               >
                 ✕
               </button>
@@ -701,6 +703,7 @@ export default function Home() {
                 sizes="90vw"
               />
             </div>
+            <p className="gallery-disclosure">Before (left) / After (right) · AI recreation based on Gillis project photos.</p>
             <div className="gallery-controls">
               <button
                 onClick={() =>

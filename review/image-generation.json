@@ -1,0 +1,37 @@
+{
+  "mode": "Built-in image_gen",
+  "prompts": [
+    "Single portrait photograph, 3:4 ratio. Recreate this lift-assisted tree work scene: yellow towable boom lift on outriggers in gravel driveway, arborist in basket beside large bare tree, white two-story house left and white detached garage behind. Keep equipment believable, worker with helmet and harness. Improve clarity and balanced exposure.",
+    "Two equal side-by-side panels in a single landscape 3:2 image. SAME fixed camera, SAME log cabin and gravel driveway in BOTH halves. LEFT: fallen pine trunks and branches across driveway. RIGHT: those trunks and branches removed, driveway clear. Retain cabin, planting, lawn and woodland unchanged.",
+    "Two equal side-by-side panels in a single landscape 3:2 image. SAME fixed camera and SAME white house left, garage rear, white picket fence right in BOTH halves. LEFT large bare branching tree beside driveway. RIGHT that specific large tree removed, keep distant trees, fence, house and garage unchanged. No new landscaping.",
+    "Two equal side-by-side panels in a single landscape 3:2 image. SAME fixed camera and SAME white clapboard outbuilding, small window, door, tan shingle roof, paved patio and tarp-covered items in BOTH halves. LEFT heavy fallen limb resting across roof and twigs on patio. RIGHT limb and twigs removed, small blue protective tarp on affected roof. Do not depict repaired roof or renovated building.",
+    "Two equal side-by-side panels in a single landscape 3:2 image. SAME fixed camera and SAME curved raised mulch island next to asphalt parking lot, plywood-sided trailer and road beyond in BOTH halves. LEFT fallen bare tree and branches obstruct parking area. RIGHT tree and debris removed with small stump still present in mulch bed. Keep background buildings and trailer aligned, no legible business signage.",
+    "Two equal side-by-side panels in a single landscape 3:2 image. SAME fixed camera and SAME grassy yard, woodland backdrop, dark rail fence and shrub border in BOTH halves. LEFT tall evergreen tree at lawn edge. RIGHT that one evergreen removed leaving low stump/woodchip patch, lawn and remaining trees unchanged. No new landscaping."
+  ],
+  "assets": [
+    {
+      "i": 1,
+      "path": "C:\\Users\\ms99s\\.codex\\generated_images\\01a22ee1-d69b-76d1-8e53-c97acddf69ca\\exec-c13152ef-9b99-4da2-9c64-d704ac2eda3e.png"
+    },
+    {
+      "i": 2,
+      "path": "C:\\Users\\ms99s\\.codex\\generated_images\\01a22ee1-d69b-76d1-8e53-c97acddf69ca\\exec-0c470534-0d26-49cb-a8cf-cc9f1f96fa84.png"
+    },
+    {
+      "i": 3,
+      "path": "C:\\Users\\ms99s\\.codex\\generated_images\\01a22ee1-d69b-76d1-8e53-c97acddf69ca\\exec-76516665-5ed5-48bf-a047-62bbcde6860e.png"
+    },
+    {
+      "i": 4,
+      "path": "C:\\Users\\ms99s\\.codex\\generated_images\\01a22ee1-d69b-76d1-8e53-c97acddf69ca\\exec-8126e3ab-abe7-4b01-a7bd-3305e46140ee.png"
+    },
+    {
+      "i": 5,
+      "path": "C:\\Users\\ms99s\\.codex\\generated_images\\01a22ee1-d69b-76d1-8e53-c97acddf69ca\\exec-54bb9388-89cf-4817-962f-112d1b2de21e.png"
+    },
+    {
+      "i": 6,
+      "path": "C:\\Users\\ms99s\\.codex\\generated_images\\01a22ee1-d69b-76d1-8e53-c97acddf69ca\\exec-e8c0af4c-2580-4f15-9910-4ca94411322a.png"
+    }
+  ]
+}

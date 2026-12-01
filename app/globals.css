@@ -522,7 +522,7 @@ h3 {
 }
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
 }
 .project-card {
@@ -532,7 +532,7 @@ h3 {
   text-align: left;
 }
 .project-photo {
-  height: 360px;
+  aspect-ratio: 3 / 2;
   position: relative;
   background: #d8dfcf;
   overflow: hidden;
@@ -541,6 +541,23 @@ h3 {
   object-fit: contain;
   transition: transform 0.4s;
 }
+.project-card .project-photo {
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+.comparison-label {
+  position: absolute;
+  top: 12px;
+  padding: 7px 12px;
+  color: #fff;
+  background: var(--forest);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.comparison-label.before { left: 12px; }
+.comparison-label.after { left: calc(50% + 12px); }
+.gallery-disclosure { font-size: 12px; color: var(--muted); }
 .project-card:hover img {
   transform: scale(1.025);
 }
@@ -685,16 +702,19 @@ h3 {
 }
 .commercial-photo {
   position: relative;
-  min-height: 540px;
+  min-height: 0;
+  aspect-ratio: 3 / 2;
+  align-self: center;
   background: #263b2d;
 }
 .commercial-photo img {
   object-fit: contain;
-  padding: 30px;
+  padding: 0;
 }
 .commercial-photo .image-tag {
   font-size: 8px;
 }
+.photo-provenance { font-size: 9px; letter-spacing: 0.08em; margin-left: auto; }
 .area {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
@@ -1248,7 +1268,7 @@ dialog::backdrop {
     padding: 60px 10%;
   }
   .commercial-photo {
-    min-height: 500px;
+    min-height: 0;
   }
   .area-card {
     padding: 30px;
@@ -1602,10 +1622,10 @@ dialog::backdrop {
     font-size: 43px;
   }
   .commercial-photo {
-    min-height: 430px;
+    min-height: 0;
   }
   .commercial-photo img {
-    padding: 25px;
+    padding: 0;
   }
   .commercial-copy .button {
     font-size: 12px;
