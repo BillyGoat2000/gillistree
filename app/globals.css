@@ -1977,3 +1977,20 @@ footer .brand-vector img { filter: invert(1); }
   .brand.brand-vector { width: 174px; height: 54px; }
   .site-header { padding-top: 6px; padding-bottom: 6px; }
 }
+
+.social-icon { width: 22px; height: 22px; display: block; flex: 0 0 auto; }
+.hero-social ul { gap: 8px; }
+.hero-social a, .footer-social a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
+}
+.hero-social a { --social-cutout: var(--forest); }
+.footer-social a { --social-cutout: var(--deep); }
+.footer-social a:hover { --social-cutout: var(--orange); }
+.footer-social li { flex: 0 0 auto; }
